@@ -5,6 +5,8 @@ A cybersecurity dashboard built using Streamlit that analyzes:
 - Malicious IPs
 - Domains
 - URLs
+## 🚀 Live Demo
+🔗 [Click Here to Open Dashboard](https://cyber-threat-intelligence-dashboard.streamlit.app/)
 
 ## Features
 
